@@ -1,6 +1,6 @@
 script_name("{ff7e14}DiChat")
 script_author("{ff7e14}solodi")
-script_version("1.9.18")
+script_version("1.9.19")
 
 local encoding = require 'encoding'
 
@@ -192,11 +192,12 @@ end
 function se.onShowDialog(id, style, title, button1, button2, text)
     local dialogSkip = {
 		[15220] = 1, -- скип фам грузовик
-		[26007] = 1, -- фамавто без хуйни
+		[26008] = 1, -- фамавто без хуйни
 		[25193] = 1, -- фамавто без хуйни
 		[27820] = 1, -- типа если далеко встал от пикапа фамавто
         [15330] = 0, -- скип акции х4
         [15531] = 1,
+		[25474] = 1,
 		[26017] = 1,  -- оплата налогов с Metall Bank Card
 		[26018] = 1, -- fam avto vc
 		[25253] = 1,
